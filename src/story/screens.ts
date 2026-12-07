@@ -262,14 +262,14 @@ export const SCREENS: Record<ScreenId, Screen> = {
     story: (f) => {
       const n = partnerCount(f.data, f.updated);
       return [
-        'A tutoring company texts you about "low Sunday focus." Your homeroom teacher mentions your "attention score." You never told anyone about your Sundays.',
+        'A tutoring company texts you about "low Sunday focus." Your homeroom teacher brings up your "attention score." You never told anyone what you do on Sundays.',
         n >= 10
-          ? `Because you allowed all data and accepted the v2.0 terms, ${n} partners are getting a piece of you.`
+          ? `You allowed all data and accepted the v2.0 terms, so ${n} partners are each getting a piece of you.`
           : f.updated === false
             ? `Declining 2.0 limited the sharing, but it did not stop the collecting. ${n} partners still got something.`
             : `Choosing Essential only helped, but the terms you accepted still let ${n} partners in.`,
-        f.plan === 'pro' ? 'Pro removed the ads. Privacy is a separate add-on.' : 'Privacy is a separate add-on.',
-        'The partners above are fictional. The access is not. In 2024 the Neurorights Foundation reviewed 30 consumer neurotechnology companies. Nearly all appeared to have access to users\' neural data with no meaningful limits on that access. (Bloomberg Law, 2024.)',
+        f.plan === 'pro' ? 'Pro got rid of the ads. Privacy costs extra.' : 'Privacy is a separate add-on.',
+        'Those partners are made up. The access isn\'t. In 2024 the Neurorights Foundation looked at 30 consumer neurotech companies. Almost all of them seemed able to reach users\' neural data, with no real limit on what they could do with it. (Bloomberg Law, 2024.)',
       ];
     },
     appLines: () => ['Your data helps our partners build better experiences for students like you.'],
@@ -307,9 +307,9 @@ export const SCREENS: Record<ScreenId, Screen> = {
     panel: 'sunset',
     title: () => 'An exciting update about the future of CortexOS',
     story: () => [
-      'Four months later, an email arrives at 6:02 a.m.',
-      'CortexOS, Inc. has been "acquired." Support ends in 30 days. Your implant is not going anywhere.',
-      'This has happened to other people. Second Sight sold its Argus II retinal implant to about 350 blind people, then stopped making and supporting the technology. One patient learned secondhand in 2020 that the company had abandoned it. When another patient\'s system broke, he had to crowdsource spare parts. (IEEE Spectrum, 2022.)',
+      'Four months later, an email shows up at 6:02 a.m.',
+      'CortexOS, Inc. has been "acquired." Support ends in 30 days. The implant stays where it is.',
+      'This has happened to real people. Second Sight sold its Argus II retinal implant to about 350 blind patients, then stopped making it and stopped supporting it. One patient found out secondhand, in 2020, that the company had walked away. When another patient\'s system broke, he had to crowdsource spare parts. (IEEE Spectrum, 2022.)',
     ],
     choices: [
       {
@@ -355,10 +355,10 @@ export const SCREENS: Record<ScreenId, Screen> = {
     endingName: 'Locked In',
     title: () => 'Ending 1 of 4: Locked In',
     story: (f) => [
-      'You pay. $39 a month, then $49 when "Legacy Care" becomes "Legacy Care Plus." Miss a payment and the implant drops to Safe Mode.',
-      f.privacyPlus ? 'You are paying for Privacy+ too. Your protection and your device are both subscriptions now.' : 'Your data keeps flowing to Nexus, the new owner.',
-      'The device still belongs to them. Getting it out would take surgery your insurance will not cover.',
-      'You wanted a free focus boost. You got a recurring bill attached to your brain.',
+      'You pay. $39 a month, then $49 when "Legacy Care" turns into "Legacy Care Plus." Miss a payment and the implant drops into Safe Mode.',
+      f.privacyPlus ? 'You are paying for Privacy+ too. Your protection and your device are both subscriptions now.' : 'Your data still goes to Nexus, the new owner.',
+      'The device is still theirs. Taking it out would mean surgery your insurance won\'t cover.',
+      'You wanted a free focus boost. You got a bill, every month, attached to your brain.',
     ],
     choices: [{ id: 'real', label: 'See what\'s real', to: 'reveal', style: 'cta', recap: 'Reached the ending: Locked In' }],
     media: ['Subscription statement graphic (planned)', 'Recap panel'],
