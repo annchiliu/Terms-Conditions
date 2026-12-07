@@ -44,6 +44,7 @@ export const SCREENS: Record<ScreenId, Screen> = {
     story: (f) => [
       `${who(f)}, your school just announced a pilot program with CortexOS, a brain implant that helps with focus and sleep.`,
       'It is free. Half your grade has already signed up. The consent form is 47 pages, but the nurse says everyone just taps Agree.',
+      'This part comes from a real study. In 2016, researchers had 543 students join a fake social network called NameDrop. About 74% skipped the privacy policy by choosing "quick join," and 98% missed clauses that gave data to the NSA and employers and promised their first-born child. (Obar & Oeldorf-Hirsch, 2016.)',
     ],
     choices: [
       {
@@ -96,7 +97,7 @@ export const SCREENS: Record<ScreenId, Screen> = {
     ],
     trick: {
       name: 'Pre-selected "Recommended" option',
-      text: 'The data-hungry choice is big, blue, and recommended. The protective choice is small, grey, and warns you that things will get worse.',
+      text: 'The data-hungry choice is big, blue, and recommended. The protective choice is small, gray, and warns you that things will get worse.',
     },
     media: ['Permissions list with 5 data types', 'Two buttons with unequal visual weight'],
   },
@@ -268,6 +269,7 @@ export const SCREENS: Record<ScreenId, Screen> = {
             ? `Declining 2.0 limited the sharing, but it did not stop the collecting. ${n} partners still got something.`
             : `Choosing Essential only helped, but the terms you accepted still let ${n} partners in.`,
         f.plan === 'pro' ? 'Pro removed the ads. Privacy is a separate add-on.' : 'Privacy is a separate add-on.',
+        'The partners above are fictional. The access is not. In 2024 the Neurorights Foundation reviewed 30 consumer neurotechnology companies. Nearly all appeared to have access to users\' neural data with no meaningful limits on that access. (Bloomberg Law, 2024.)',
       ];
     },
     appLines: () => ['Your data helps our partners build better experiences for students like you.'],
@@ -307,6 +309,7 @@ export const SCREENS: Record<ScreenId, Screen> = {
     story: () => [
       'Four months later, an email arrives at 6:02 a.m.',
       'CortexOS, Inc. has been "acquired." Support ends in 30 days. Your implant is not going anywhere.',
+      'This has happened to other people. Second Sight sold its Argus II retinal implant to about 350 blind people, then stopped making and supporting the technology. One patient learned secondhand in 2020 that the company had abandoned it. When another patient\'s system broke, he had to crowdsource spare parts. (IEEE Spectrum, 2022.)',
     ],
     choices: [
       {
@@ -413,6 +416,7 @@ export const SCREENS: Record<ScreenId, Screen> = {
     story: () => [
       'You tapped "No thanks." Nothing happened. You still have your own brain, your own sleep problems, and a slightly different social life.',
       'Over the next year you watch Maya get the notices below, one by one.',
+      'Those notices are the shape of a real shutdown. Second Sight sold its Argus II retinal implant to about 350 blind people, then stopped making and supporting the technology. One patient learned secondhand in 2020 that the company had abandoned it. (IEEE Spectrum, 2022.)',
       'Your choice was real because it came before the implant. After the surgery, every "decline" came with a price.',
     ],
     choices: [{ id: 'real', label: 'See what\'s real', to: 'reveal', style: 'cta', recap: 'Reached the ending: The Opt-Out' }],

@@ -168,7 +168,7 @@ export default function App() {
       )}
 
       <footer className="footer">
-        <p>Fictional story. Not medical or legal advice. Sources on the final screen.</p>
+        <p>Fictional story. Not medical or legal advice. A few sources are named along the way, and the full list is on the final screen.</p>
       </footer>
     </div>
   );
